@@ -1,6 +1,6 @@
 # Fashion Image Classification with CNN — CodeNova Task 4
 
-End-to-end Fashion-MNIST image classification project comparing an **MLP baseline** with a **Convolutional Neural Network (CNN)**. Built with Python, TensorFlow/Keras, scikit-learn, and Gradio.
+End-to-end Fashion-MNIST image classification project comparing an **MLP baseline** with a **Convolutional Neural Network (CNN)**. Built with Python, TensorFlow/Keras, scikit-learn, and Matplotlib.
 
 ## Google Colab
 Open [Fashion_Image_Classification_CNN.ipynb](Fashion_Image_Classification_CNN.ipynb) in Google Colab. Select GPU in **Runtime → Change runtime type** if available; CPU also works. Run cells in order.
@@ -9,7 +9,6 @@ Open [Fashion_Image_Classification_CNN.ipynb](Fashion_Image_Classification_CNN.i
 ```bash
 pip install -r requirements.txt
 python train.py
-python app.py
 ```
 
 ## Dataset
@@ -26,7 +25,7 @@ Fashion-MNIST, built into Keras: 60,000 official training images and 10,000 test
 5. Train CNN (Conv 32 → BatchNorm → Pool → Conv 64 → BatchNorm → Pool → Dense 128 → Dropout → Softmax).
 6. Monitor validation loss using early stopping; evaluate both models using the untouched test set.
 7. Export test accuracy/loss, confusion matrix, class-wise precision/recall/F1, sample prediction images and confidence scores.
-8. Save Keras models and launch a Gradio image prediction demo.
+8. Save Keras models and inspect prediction examples directly in the notebook.
 
 ## Generated results (after training)
 - `models/fashion_cnn.keras`
@@ -42,7 +41,7 @@ Fashion-MNIST, built into Keras: 60,000 official training images and 10,000 test
 **Accuracy is deliberately not claimed until the notebook or training script has been executed.** The saved model files and charts are generated during training, not pre-uploaded.
 
 ## Limitations
-The demo works best with black-background, low-resolution, grayscale fashion images matching Fashion-MNIST. Normal color photographs may be out of distribution. Softmax scores should not be interpreted as guaranteed correctness.
+The model works best with black-background, low-resolution, grayscale fashion images matching Fashion-MNIST. Normal color photographs may be out of distribution. Softmax scores should not be interpreted as guaranteed correctness.
 
 ## Future work
 Data augmentation, hyperparameter tuning, class confusion analysis, calibration, and evaluation on real-world fashion photographs.
