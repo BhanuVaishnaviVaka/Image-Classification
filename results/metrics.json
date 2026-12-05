@@ -1,0 +1,6 @@
+{
+  "mlp_test_accuracy": 0.8539000153541565,
+  "cnn_test_accuracy": 0.8995000123977661,
+  "cnn_macro_f1": 0.8996394950308882,
+  "cnn_training_epochs": 7
+}
