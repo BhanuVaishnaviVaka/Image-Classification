@@ -38,7 +38,21 @@ Fashion-MNIST, built into Keras: 60,000 official training images and 10,000 test
 - `results/sample_predictions.png`, `results/prediction_logs.csv`
 - `results/metrics.json`
 
-**Accuracy is deliberately not claimed until the notebook or training script has been executed.** The saved model files and charts are generated during training, not pre-uploaded.
+## Verified Google Colab results (5 December 2026)
+
+These are real results from the user-provided Fashion-MNIST training run, evaluated on the official held-out **10,000 test images**:
+
+| Metric | MLP baseline | CNN |
+|---|---:|---:|
+| Test accuracy | 85.39% | **89.95%** |
+| Test loss | 0.4019 | **0.2678** |
+
+- CNN improvement over the MLP: **4.56 percentage points**
+- CNN macro F1-score: **89.96%**
+- CNN training epochs: **7** (early stopping)
+- Lowest recall category: **Shirt (72.6%)**; highest: **Sneaker (98.7%)**
+
+The verified `results/metrics.json`, `results/model_comparison.csv`, and `results/classification_report.csv` are included in this repository. Generated plots, full prediction logs, and large model weights are retained in the original Colab results archive and are not currently committed here.
 
 ## Limitations
 The model works best with black-background, low-resolution, grayscale fashion images matching Fashion-MNIST. Normal color photographs may be out of distribution. Softmax scores should not be interpreted as guaranteed correctness.
