@@ -1,4 +1,4 @@
-# Fashion Image Classification with CNN — CodeNova Task 4
+# Fashion Image Classification with CNN
 
 End-to-end Fashion-MNIST image classification project comparing an **MLP baseline** with a **Convolutional Neural Network (CNN)**. Built with Python, TensorFlow/Keras, scikit-learn, and Matplotlib.
 
