@@ -1,4 +1,4 @@
-"""CodeNova Task 4: Fashion-MNIST MLP baseline vs CNN.
+"""Fashion-MNIST MLP baseline vs CNN.
 Run: python train.py
 GPU optional. Data downloaded by Keras automatically.
 """
