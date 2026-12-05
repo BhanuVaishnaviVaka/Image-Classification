@@ -1,0 +1,6 @@
+models/
+results/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pyc
